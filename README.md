@@ -26,7 +26,6 @@ Server runs on: http://localhost:3000
 |----|----|-----|
 |GET |/tasks | Get all tasks|
 |GET | /tasks/:id| Get task by id|
-|
 |POST|/tasks |Create task|
 |PUT | /tasks/:id |Update task |
 |DELETE | /tasks/:id |Delete task |
